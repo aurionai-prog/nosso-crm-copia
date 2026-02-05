@@ -1,0 +1,8 @@
+{
+  "name": "NexusCRM AI",
+  "description": "A high-performance AI-powered CRM MVP with Kanban pipeline, lead capture, and intelligent automation features.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
